@@ -2,7 +2,7 @@
 
 El stderr de un dev, a todo volumen.
 
-Web oficial y presskit: https://carlosazaustre.github.io/czstr/
+Web oficial y presskit: https://czstr.dev/
 
 ```text
 czstr@dev:~$ cat README.md
