@@ -1,0 +1,3 @@
+.DS_Store
+# the asset pipeline reads ../brand, ../releases and ../profiles, which live outside this repo
+build-assets.sh

@@ -1,0 +1,24 @@
+:root {
+  --cz-bg-void: #0B0814;
+  --cz-ink: #160B26;
+  --cz-bg-rack: #27193F;
+  --cz-line-cable: #473169;
+  --cz-paper: #F4F0E6;
+  --cz-comment: #8A84A3;
+  --cz-hoodie: #E1A633;
+  --cz-signal: #FFD21A;
+  --cz-err-critical: #FF3B3B;
+  --cz-diff-add: #3DDC6B;
+  --cz-diff-del: var(--cz-err-critical);
+  --cz-warn-sunrise: #FA7D2F;
+  --cz-stdout: #35E8E0;
+  --cz-agent: #FF4FA3;
+
+  --cz-font-wordmark: "Archivo", sans-serif;
+  --cz-font-display: "Archivo Black", "Archivo", sans-serif;
+  --cz-font-text: "Archivo", sans-serif;
+  --cz-font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --cz-stroke-ratio: 0.1;
+  --cz-shadow-ratio: 0.085;
+}

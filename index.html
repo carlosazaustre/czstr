@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CZSTR · El stderr de un dev, a todo volumen</title>
+  <meta name="description" content="El stderr de un dev, a todo volumen. Nu-metal sobre IA, agentes y deploys en viernes.">
+  <meta name="theme-color" content="#0B0814">
+  <link rel="icon" href="assets/logo/czstr-isotipo-favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="music.musician">
+  <meta property="og:title" content="CZSTR">
+  <meta property="og:description" content="El stderr de un dev, a todo volumen. Nu-metal sobre IA, agentes y deploys en viernes.">
+  <meta property="og:image" content="https://carlosazaustre.github.io/czstr/assets/img/og-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://carlosazaustre.github.io/czstr/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@700;800&display=swap">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#releases">Saltar a las releases</a>
+
+  <header class="statusbar statusbar--top">
+    <a class="monogram" href="#top" aria-label="CZSTR, inicio"><span class="u">czstr@dev</span><span class="p">:~</span><span class="s">$</span></a>
+    <nav aria-label="Secciones">
+      <a href="#releases">releases</a>
+      <a href="#fork">fork</a>
+      <a href="#letras">letras</a>
+      <a href="#press">press</a>
+    </nav>
+    <span class="statusbar__meta">latest v1.0.0</span>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero__art">
+        <source media="(max-width: 720px)" srcset="assets/img/riff-square-900.jpg">
+        <source media="(max-width: 1600px)" srcset="assets/img/hero-riff-1440.jpg">
+        <img src="assets/img/hero-riff-2560.jpg" width="2560" height="1097"
+             alt="Ilustración de cómic: el dev de la sudadera mostaza toca una guitarra con cuerpo de teclado mecánico entre pilas de amplificadores hechas de racks.">
+      </picture>
+
+      <div class="hero__plate">
+        <h1 id="hero-title" class="hero__wordmark">
+          <picture>
+            <source media="(max-width: 359px)" srcset="assets/logo/czstr-wordmark-compact-paper.svg">
+            <img src="assets/logo/czstr-wordmark-paper.svg" alt="CZSTR" width="4338" height="712">
+          </picture>
+        </h1>
+        <p class="hero__tagline">El stderr de un dev, a todo volumen.</p>
+        <p class="hero__sub">Nu-metal sobre IA, agentes y deploys en viernes.</p>
+
+        <div class="term-line" aria-label="czstr@dev:~$ play deprecado-al-amanecer --version 1.0.0. Salida: v1.0.0, hash fafc200">
+          <p aria-hidden="true"><span class="prompt"><span class="u">czstr@dev</span><span class="p">:~</span><span class="s">$</span></span> <span class="typed" data-type>play deprecado-al-amanecer --version 1.0.0</span><span class="cursor" data-cursor>█</span></p>
+          <p class="term-line__out" aria-hidden="true" data-out>▶ v1.0.0 · fafc200</p>
+        </div>
+
+        <div class="hero__actions">
+          <a class="btn btn--signal" href="#v1.0.0">▶ escuchar v1.0.0</a>
+          <a class="btn btn--ghost" href="#letras">cat letras/</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="releases" aria-labelledby="releases-title">
+      <header class="section__head">
+        <p class="kicker"><span class="s">$</span> git tag --sort=-v:refname</p>
+        <h2 id="releases-title" class="section__title">Releases</h2>
+        <p class="section__lede">Cada canción es una versión. Un single nuevo sube el MINOR; una era nueva, el MAJOR.</p>
+      </header>
+
+      <article class="release release--wip" id="next" aria-labelledby="t-next">
+        <div class="release__art release__art--wip" aria-hidden="true">
+          <p class="wip__tape"><span>PRE-RELEASE · NO USAR EN PRODUCCIÓN</span></p>
+        </div>
+        <div class="release__body">
+          <p class="release__tags"><span class="badge badge--pre">v1.1.0-beta</span><span class="tag">pre-release</span></p>
+          <h3 id="t-next" class="title"><span>En</span><span class="key">proceso</span></h3>
+          <p class="meta">sin hash · sin fecha</p>
+          <p class="release__lede">El siguiente single está en <code>-beta</code>. Cuando salga, aparecerá aquí con su portada y su letra.</p>
+<pre class="terminal wip__log"><span class="prompt"><span class="u">czstr@dev</span><span class="p">:~</span><span class="s">$</span></span> git checkout v1.1.0
+<span class="e">error: pathspec 'v1.1.0' did not match any file(s) known to git</span></pre>
+        </div>
+      </article>
+
+      <article class="release" id="v1.0.0" style="--burst: var(--cz-signal)" aria-labelledby="t-100">
+        <figure class="release__art" data-canvas>
+          <img src="assets/img/v1.0.0-deprecado-al-amanecer-cover-900.jpg" width="900" height="900" loading="lazy"
+               alt="Portada de Deprecado al amanecer: el dev grita con las manos en la cabeza ante un estallido amarillo y un 1 gigante.">
+          <video muted loop playsinline preload="none" aria-hidden="true"
+                 data-src="assets/video/v1.0.0-deprecado-al-amanecer-canvas.mp4"></video>
+        </figure>
+        <div class="release__body">
+          <p class="release__tags"><span class="badge">v1.0.0</span><span class="tag">major · era 1</span></p>
+          <h3 id="t-100" class="title"><span class="key">Deprecado</span><span>al amanecer</span></h3>
+          <p class="meta">fafc200 · 2026-11-26 · skate punk / pop-punk · 180 bpm · 1:41</p>
+          <p class="release__lede">Me despierto, café en mano, git pull y a rezar. Ayer era experto en Ollama; hoy hay diez modelos más y mi stack de ayer es pura arqueología.</p>
+          <ul class="changelog" aria-label="changelog">
+            <li><span class="breaking">BREAKING CHANGE:</span> forked from upstream</li>
+            <li><span class="feat">feat:</span> un modelo nuevo cada mañana</li>
+            <li><span class="deprecated">deprecated:</span> todo lo que aprendí ayer</li>
+            <li><span class="fix">fix:</span> ninguno. Mañana sale GPT-8</li>
+          </ul>
+          <ul class="platforms" aria-label="Dónde escucharla">
+            <li><a class="platform is-pending" aria-disabled="true">spotify <span># en cola</span></a></li>
+            <li><a class="platform is-pending" aria-disabled="true">apple music <span># en cola</span></a></li>
+            <li><a class="platform is-pending" aria-disabled="true">youtube music <span># en cola</span></a></li>
+            <li><a class="platform is-pending" aria-disabled="true">videoclip <span># en cola</span></a></li>
+          </ul>
+        </div>
+      </article>
+
+      <p class="note"># los enlaces llegan cuando el distribuidor termine. sin fecha: la fecha del roadmap es la primera mentira de cualquier proyecto.</p>
+    </section>
+
+    <section class="section section--fork" id="fork" aria-labelledby="fork-title">
+      <header class="section__head">
+        <p class="kicker"><span class="s">$</span> git log --oneline upstream..HEAD</p>
+        <h2 id="fork-title" class="section__title">El fork</h2>
+      </header>
+
+      <div class="fork">
+        <figure class="fork__portrait">
+          <img src="assets/img/riff-square-900.jpg" width="900" height="900" loading="lazy"
+               alt="Retrato de cómic: el dev de la sudadera mostaza sonríe con la guitarra-teclado sobre fondo violeta oscuro.">
+        </figure>
+
+        <div class="fork__copy">
+          <p>Upstream da clases. Explica Clean Architecture con calma, recomienda leer el diff antes de hacer merge y defiende que la IA es una herramienta más. Todo eso sigue siendo verdad.</p>
+          <p>Yo soy lo que pasa en la otra rama: el dev que ve salir un modelo nuevo cada mañana, que tiene cien archivos generados esperando review y que sabe que la metodología de esta semana caducará antes que su sprint. Uso IA todos los días, y por eso sé exactamente dónde duele.</p>
+          <p>El rap-rock de principios de los 2000 convirtió la frustración de una generación en estribillos. Yo uso ese molde para la de esta, con jerga real, versionado semántico y un cómic dibujado a tinta.</p>
+          <ul class="claims">
+            <li><span># </span>Breaking changes en Drop-D.</li>
+            <li><span># </span>Se quedó en producción un viernes a las 19:00.</li>
+            <li><span># </span>Comprimido para ahorrar contexto. Se lee <em class="say">cazaustre</em>.</li>
+          </ul>
+        </div>
+
+        <pre class="terminal fork__readme" aria-label="README del proyecto"><span class="prompt"><span class="u">czstr@dev</span><span class="p">:~</span><span class="s">$</span></span> cat README.md
+
+<b># CZSTR</b>
+
+fork no oficial de un ingeniero de software senior.
+upstream enseña buenas prácticas. esta rama se quedó en producción
+un viernes a las 19:00 y no ha vuelto.
+
+<span class="c">género</span>     nu-metal / rap-rock / industrial
+<span class="c">afinación</span>  drop-d
+<span class="c">estable</span>    v1.0.0 (deprecado al amanecer)
+<span class="c">soporte</span>    ninguno
+
+<b>## releases</b>
+v1.1.0-beta      <span class="c">en proceso</span>
+v1.0.0  <span class="c">fafc200</span>  deprecado al amanecer
+
+<b>## known issues</b>
+- lo que aprendí ayer ya está deprecated
+- no responde a issues en horario laboral
+
+<span class="prompt"><span class="u">czstr@dev</span><span class="p">:~</span><span class="s">$</span></span> <span class="cursor" data-cursor>█</span></pre>
+      </div>
+    </section>
+
+    <section class="section" id="letras" aria-labelledby="letras-title">
+      <header class="section__head">
+        <p class="kicker"><span class="s">$</span> less letras/</p>
+        <h2 id="letras-title" class="section__title">Letras</h2>
+        <p class="section__lede">Tal como entraron en Suno. Las etiquetas de sección van como comentarios.</p>
+      </header>
+
+      <details class="lyrics" open>
+        <summary><span class="badge">v1.0.0</span> deprecado-al-amanecer.txt</summary>
+<pre class="terminal"><span class="c"># verse 1</span>
+Me despierto, café en mano,
+git pull y a rezar
+Ayer era experto en Ollama,
+hoy no sé ni empezar
+Salió un paper a las tres,
+mientras yo dormía
+Ahora mi stack de ayer
+es pura arqueología.
+
+<span class="c"># verse 2</span>
+Tengo la VRAM quemada
+de tanto fine-tuning
+Y el cliente ya pregunta:
+"¿Por qué no usamos OpenClaw?"
+Miro Hugging Face y tiemblo,
+hay diez modelos más
+Mi entorno de Python explota,
+¡no puedo más!
+
+<span class="c"># chorus</span>
+La IA me está estresando,
+no encuentro la salida
+Cada día sale un modelo nuevo
+y no me da la vida
+La IA me está estresando,
+el hype me contamina
+Quiero volver a jQuery
+y vivir sin dopamina.
+
+<span class="c"># verse 3</span>
+Gemini, Claude, Mistral...
+ya no me sé los nombres
+Se pelean por los benchmarks,
+se sienten superhombres
+Yo solo quiero un script
+que me centre un div
+Pero la IA me sugiere
+refactorizar mi vida en Rust.
+
+<span class="c"># bridge</span>
+A veces sueño con bloques... cuadrados y sencillos
+Sin redes neuronales,
+solo picos y martillos.
+Quiero apagar el server,
+cerrar el Docker ya
+Irme a mi mundo survival...
+y que le den a la IA.
+
+<span class="c"># final chorus</span>
+La IA me está estresando,
+no encuentro la salida
+Cada día sale un modelo nuevo
+y no me da la vida
+La IA me está estresando,
+el hype me contamina
+<span class="e">¡Mañana sale GPT-8
+y se acaba la partida!</span></pre>
+      </details>
+    </section>
+
+    <section class="section" id="press" aria-labelledby="press-title">
+      <header class="section__head">
+        <p class="kicker"><span class="s">$</span> ls press/</p>
+        <h2 id="press-title" class="section__title">Press</h2>
+        <p class="section__lede">Bios, imágenes y marca para quien escriba sobre esto. Se escribe <code>CZSTR</code>, siempre en mayúsculas, y nunca se abrevia.</p>
+      </header>
+
+      <div class="press">
+        <article class="bio">
+          <header class="bio__head">
+            <h3>bio-larga.txt</h3>
+            <button class="copy" type="button" data-copy="bio-long">copiar</button>
+          </header>
+          <div id="bio-long" class="bio__text">
+            <p>CZSTR es el fork no oficial de un ingeniero de software senior que dedica sus días a enseñar buenas prácticas, arquitectura limpia y calma profesional. Esta rama se quedó atrapada en producción un viernes a las 19:00 y desde entonces dice, gritando en Drop-D, lo que el original se guarda para no publicarlo en LinkedIn.</p>
+            <p>Nu-metal y rap-rock con la energía de principios de los 2000, guitarras afinadas en Drop-D, scratches de vinilo y sintetizadores oscuros. Las letras hablan de modelos que quedan deprecados antes del desayuno, agentes que generan más código del que nadie puede revisar, guerras de LLMs y metodologías que caducan cada semana.</p>
+            <p>El nombre es cazaustre sin vocales: comprimido para ahorrar tokens en la ventana de contexto.</p>
+            <p>Cada canción se publica como una versión. v1.0.0: Deprecado al amanecer.</p>
+            <p>Producido con herramientas de IA generativa. Revisado, a duras penas, por un humano cansado.</p>
+          </div>
+        </article>
+
+        <article class="bio bio--short">
+          <header class="bio__head">
+            <h3>bio-corta.txt</h3>
+            <button class="copy" type="button" data-copy="bio-short">copiar</button>
+          </header>
+          <div id="bio-short" class="bio__text">
+            <p>El stderr de un dev, a todo volumen. Nu-metal sobre IA, agentes y deploys en viernes.</p>
+          </div>
+        </article>
+
+        <article class="ai">
+          <h3><span class="s">$</span> cat CREDITS.ai</h3>
+          <dl>
+            <dt>canciones</dt><dd>Suno, con letras y estilos escritos a mano</dd>
+            <dt>ilustraciones</dt><dd>Nano Banana en Magnific, una por frase de la letra</dd>
+            <dt>animación</dt><dd>Kling en Magnific</dd>
+            <dt>montaje</dt><dd>HyperFrames</dd>
+            <dt>revisión</dt><dd>un humano cansado, a duras penas</dd>
+          </dl>
+          <p class="ai__why"># esconderlo en una canción sobre no poder revisar lo que genera la IA habría sido raro.</p>
+        </article>
+
+        <ul class="downloads" aria-label="Descargas">
+          <li><a href="assets/press/czstr-avatar-riff-1600.jpg" download><span class="name">avatar-riff.jpg</span><span class="c">1600 × 1600 · 956 KB</span></a></li>
+          <li><a href="assets/press/czstr-header-riff-5120.jpg" download><span class="name">header-riff.jpg</span><span class="c">5120 × 2194 · 2,0 MB</span></a></li>
+          <li><a href="assets/press/v1.0.0-deprecado-al-amanecer-cover-3000.jpg" download><span class="name">v1.0.0-cover.jpg</span><span class="c">3000 × 3000 · 3,7 MB</span></a></li>
+          <li><a href="assets/logo/czstr-wordmark-paper.svg" download><span class="name">wordmark-paper.svg</span><span class="c">sobre fondo oscuro</span></a></li>
+          <li><a href="assets/logo/czstr-wordmark-ink.svg" download><span class="name">wordmark-ink.svg</span><span class="c">sobre fondo claro</span></a></li>
+          <li><a href="assets/logo/czstr-isotipo-square.svg" download><span class="name">isotipo.svg</span><span class="c">desde 48 px</span></a></li>
+          <li><a href="assets/tokens.css" download><span class="name">tokens.css</span><span class="c">color y tipos</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="statusbar statusbar--bottom">
+    <span class="monogram"><span class="u">czstr@dev</span><span class="p">:~</span><span class="s">$</span> <span class="cursor" data-cursor>█</span></span>
+    <span class="statusbar__meta">soporte: ninguno · v1.0.0 · fafc200</span>
+  </footer>
+</body>
+</html>
