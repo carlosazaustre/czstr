@@ -370,6 +370,10 @@ em { font-style: normal; }
 /* ---------- footer ---------- */
 
 .statusbar--bottom { margin-top: clamp(72px, 10vw, 120px); }
+.social { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.social a { color: var(--cz-paper); text-decoration: none; }
+.social a span { color: var(--cz-comment); }
+.social a:hover span { color: var(--cz-signal); }
 
 /* ---------- motion ---------- */
 

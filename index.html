@@ -4,18 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CZSTR · El stderr de un dev, a todo volumen</title>
-  <meta name="description" content="El stderr de un dev, a todo volumen. Nu-metal sobre IA, agentes y deploys en viernes.">
+  <meta name="description" content="Nu-metal y rap-rock sobre IA, agentes y deploys en viernes. El fork no oficial de un dev senior. Videoclip de v1.0.0, letras y presskit.">
+  <link rel="canonical" href="https://czstr.dev/">
   <meta name="theme-color" content="#0B0814">
   <link rel="icon" href="assets/logo/czstr-isotipo-favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon-180.png">
 
-  <meta property="og:type" content="music.musician">
-  <meta property="og:title" content="CZSTR">
-  <meta property="og:description" content="El stderr de un dev, a todo volumen. Nu-metal sobre IA, agentes y deploys en viernes.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CZSTR">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://czstr.dev/">
+  <meta property="og:title" content="CZSTR · El stderr de un dev, a todo volumen">
+  <meta property="og:description" content="Nu-metal y rap-rock sobre IA, agentes y deploys en viernes. El fork no oficial de un dev senior. Videoclip de v1.0.0, letras y presskit.">
   <meta property="og:image" content="https://czstr.dev/assets/img/og-1200x630.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:url" content="https://czstr.dev/">
+  <meta property="og:image:alt" content="CZSTR: el dev de la sudadera mostaza sonríe con una guitarra-teclado junto al wordmark y la frase El stderr de un dev, a todo volumen.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CZSTR · El stderr de un dev, a todo volumen">
+  <meta name="twitter:description" content="Nu-metal y rap-rock sobre IA, agentes y deploys en viernes. El fork no oficial de un dev senior. Videoclip de v1.0.0, letras y presskit.">
+  <meta name="twitter:image" content="https://czstr.dev/assets/img/og-1200x630.jpg">
+  <meta name="twitter:image:alt" content="CZSTR: el dev de la sudadera mostaza sonríe con una guitarra-teclado junto al wordmark y la frase El stderr de un dev, a todo volumen.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "@id": "https://czstr.dev/#czstr",
+    "name": "CZSTR",
+    "url": "https://czstr.dev/",
+    "description": "Nu-metal y rap-rock sobre IA, agentes y deploys en viernes. El fork no oficial de un dev senior. Videoclip de v1.0.0, letras y presskit.",
+    "slogan": "El stderr de un dev, a todo volumen.",
+    "genre": ["Nu metal", "Rap rock"],
+    "image": "https://czstr.dev/assets/img/riff-square-900.jpg",
+    "logo": "https://czstr.dev/assets/logo/apple-touch-icon-180.png",
+    "sameAs": [
+      "https://youtube.com/@czstr",
+      "https://instagram.com/czstr.dev",
+      "https://tiktok.com/@czstr.dev"
+    ],
+    "track": [{
+      "@type": "MusicRecording",
+      "name": "Deprecado al amanecer",
+      "url": "https://czstr.dev/#v1.0.0",
+      "byArtist": { "@id": "https://czstr.dev/#czstr" },
+      "datePublished": "2026-11-26",
+      "duration": "PT1M41S",
+      "genre": "Skate punk",
+      "image": "https://czstr.dev/assets/img/v1.0.0-deprecado-al-amanecer-cover-900.jpg",
+      "sameAs": ["https://youtu.be/CFdnmJ63KIk"]
+    }]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +84,7 @@
       <picture class="hero__art">
         <source media="(max-width: 720px)" srcset="assets/img/riff-square-900.jpg">
         <source media="(max-width: 1600px)" srcset="assets/img/hero-riff-1440.jpg">
-        <img src="assets/img/hero-riff-2560.jpg" width="2560" height="1097"
+        <img src="assets/img/hero-riff-2560.jpg" width="2560" height="1097" fetchpriority="high"
              alt="Ilustración de cómic: el dev de la sudadera mostaza toca una guitarra con cuerpo de teclado mecánico entre pilas de amplificadores hechas de racks.">
       </picture>
 
@@ -63,7 +104,7 @@
         </div>
 
         <div class="hero__actions">
-          <a class="btn btn--signal" href="#v1.0.0">▶ escuchar v1.0.0</a>
+          <a class="btn btn--signal" href="https://youtu.be/CFdnmJ63KIk" target="_blank" rel="noopener">▶ videoclip v1.0.0</a>
           <a class="btn btn--ghost" href="#letras">cat letras/</a>
         </div>
       </div>
@@ -109,15 +150,15 @@
             <li><span class="fix">fix:</span> ninguno. Mañana sale GPT-8</li>
           </ul>
           <ul class="platforms" aria-label="Dónde escucharla">
+            <li><a class="platform" href="https://youtu.be/CFdnmJ63KIk" target="_blank" rel="noopener">▶ videoclip <span># youtube</span></a></li>
             <li><a class="platform is-pending" aria-disabled="true">spotify <span># en cola</span></a></li>
             <li><a class="platform is-pending" aria-disabled="true">apple music <span># en cola</span></a></li>
             <li><a class="platform is-pending" aria-disabled="true">youtube music <span># en cola</span></a></li>
-            <li><a class="platform is-pending" aria-disabled="true">videoclip <span># en cola</span></a></li>
           </ul>
         </div>
       </article>
 
-      <p class="note"># los enlaces llegan cuando el distribuidor termine. sin fecha: la fecha del roadmap es la primera mentira de cualquier proyecto.</p>
+      <p class="note"># el resto de enlaces llega cuando el distribuidor termine. sin fecha: la fecha del roadmap es la primera mentira de cualquier proyecto.</p>
     </section>
 
     <section class="section section--fork" id="fork" aria-labelledby="fork-title">
@@ -297,6 +338,11 @@ y se acaba la partida!</span></pre>
 
   <footer class="statusbar statusbar--bottom">
     <span class="monogram"><span class="u">czstr@dev</span><span class="p">:~</span><span class="s">$</span> <span class="cursor" data-cursor>█</span></span>
+    <nav class="social" aria-label="Redes">
+      <a href="https://youtube.com/@czstr" target="_blank" rel="noopener me">youtube <span>@czstr</span></a>
+      <a href="https://instagram.com/czstr.dev" target="_blank" rel="noopener me">instagram <span>@czstr.dev</span></a>
+      <a href="https://tiktok.com/@czstr.dev" target="_blank" rel="noopener me">tiktok <span>@czstr.dev</span></a>
+    </nav>
     <span class="statusbar__meta">soporte: ninguno · v1.0.0 · fafc200</span>
   </footer>
 </body>

@@ -4,6 +4,11 @@ El stderr de un dev, a todo volumen.
 
 Web oficial y presskit: https://czstr.dev/
 
+- Videoclip v1.0.0: https://youtu.be/CFdnmJ63KIk
+- YouTube: https://youtube.com/@czstr
+- Instagram: https://instagram.com/czstr.dev
+- TikTok: https://tiktok.com/@czstr.dev
+
 ```text
 czstr@dev:~$ cat README.md
 
