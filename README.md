@@ -8,6 +8,9 @@ Web oficial y presskit: https://czstr.dev/
 - YouTube: https://youtube.com/@czstr
 - Instagram: https://instagram.com/czstr.dev
 - TikTok: https://tiktok.com/@czstr.dev
+- Spotify: https://open.spotify.com/artist/6LeaaFwqRnFV5q72r11X1O
+- Apple Music: https://music.apple.com/es/artist/czstr/6840389449
+- YouTube Music: https://music.youtube.com/channel/UCIPuA2DOyDmaWp0Qn2WZQog
 
 ```text
 czstr@dev:~$ cat README.md

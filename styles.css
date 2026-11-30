@@ -370,7 +370,8 @@ em { font-style: normal; }
 /* ---------- footer ---------- */
 
 .statusbar--bottom { margin-top: clamp(72px, 10vw, 120px); }
-.social { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.social { display: grid; grid-template-columns: repeat(3, auto); gap: 12px 24px; }
+@media (max-width: 620px) { .social { grid-template-columns: repeat(2, auto); } }
 .social a { color: var(--cz-paper); text-decoration: none; }
 .social a span { color: var(--cz-comment); }
 .social a:hover span { color: var(--cz-signal); }
